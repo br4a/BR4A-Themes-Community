@@ -1,3 +1,14 @@
 {
- "themes": []
+ "themes": [
+  {
+   "id": "1fa9424cc7b74f0ea11fdedffe03f92b",
+   "name": "Jujutsu Kaisen",
+   "author": "BR4A",
+   "editions": [
+    "banana",
+    "potato"
+   ],
+   "approved": 1796835151
+  }
+ ]
 }
