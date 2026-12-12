@@ -1,6 +1,17 @@
 {
  "themes": [
   {
+   "id": "e9458c54e3e7419bab75ddc3b8cb3c32",
+   "name": "Youssef Custom First",
+   "author": "B7-Youssef",
+   "editions": [
+    "banana",
+    "default",
+    "potato"
+   ],
+   "approved": 1797116407
+  },
+  {
    "id": "1fa9424cc7b74f0ea11fdedffe03f92b",
    "name": "Jujutsu Kaisen",
    "author": "BR4A",
