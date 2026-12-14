@@ -1,6 +1,17 @@
 {
  "themes": [
   {
+   "id": "7eec447e3bb743f0b5bc19d69a7c0e3a",
+   "name": "Alpha",
+   "author": "alpha group",
+   "editions": [
+    "banana",
+    "default",
+    "potato"
+   ],
+   "approved": 1797280662
+  },
+  {
    "id": "c187354fb2a7463aa2534a09ba04cec2",
    "name": "Alpha",
    "author": "alpha group",
