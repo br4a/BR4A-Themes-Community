@@ -1,6 +1,17 @@
 {
  "themes": [
   {
+   "id": "c187354fb2a7463aa2534a09ba04cec2",
+   "name": "Alpha",
+   "author": "alpha group",
+   "editions": [
+    "banana",
+    "default",
+    "potato"
+   ],
+   "approved": 1797280637
+  },
+  {
    "id": "e9458c54e3e7419bab75ddc3b8cb3c32",
    "name": "Youssef Custom First",
    "author": "B7-Youssef",
